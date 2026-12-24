@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "fleet": "Lintas Kilat Logistics (fictional)",
+    "drivers": 40,
+    "weeks": 4,
+    "trips": 2344,
+    "pings": 2779590,
+    "total_km": 39188.7,
+    "median_score": 79.8,
+    "weekly_avoidable_idle_cost": 12.17,
+    "annualised_avoidable_idle_cost": 632.99,
+    "annualised_avoidable_idle_co2_kg": 1211.7,
+    "eb_alpha": 6.78
+  },
+  "segmentation": {
+    "n_true_trips": 2344,
+    "n_segmented": 2344,
+    "exact_one_to_one": true,
+    "min_purity": 1.0
+  },
+  "stops_detected": 5259,
+  "detection": {
+    "erratic": {
+      "tp": 182,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.984,
+      "recall": 1.0,
+      "f1": 0.992,
+      "n_truth": 182
+    },
+    "harsh_accel": {
+      "tp": 148,
+      "fp": 0,
+      "fn": 11,
+      "precision": 1.0,
+      "recall": 0.931,
+      "f1": 0.964,
+      "n_truth": 159
+    },
+    "harsh_brake": {
+      "tp": 1483,
+      "fp": 43,
+      "fn": 34,
+      "precision": 0.972,
+      "recall": 0.978,
+      "f1": 0.975,
+      "n_truth": 1517
+    },
+    "harsh_corner": {
+      "tp": 837,
+      "fp": 7,
+      "fn": 25,
+      "precision": 0.992,
+      "recall": 0.971,
+      "f1": 0.981,
+      "n_truth": 862
+    },
+    "idling": {
+      "tp": 883,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.994,
+      "recall": 1.0,
+      "f1": 0.997,
+      "n_truth": 883
+    },
+    "speeding": {
+      "tp": 433,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "n_truth": 433
+    }
+  },
+  "detection_raw_threshold": {
+    "erratic": {
+      "tp": 182,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.984,
+      "recall": 1.0,
+      "f1": 0.992,
+      "n_truth": 182
+    },
+    "harsh_accel": {
+      "tp": 158,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.988,
+      "recall": 0.994,
+      "f1": 0.991,
+      "n_truth": 159
+    },
+    "harsh_brake": {
+      "tp": 1517,
+      "fp": 4634,
+      "fn": 0,
+      "precision": 0.247,
+      "recall": 1.0,
+      "f1": 0.396,
+      "n_truth": 1517
+    },
+    "harsh_corner": {
+      "tp": 862,
+      "fp": 3880,
+      "fn": 0,
+      "precision": 0.182,
+      "recall": 1.0,
+      "f1": 0.308,
+      "n_truth": 862
+    },
+    "idling": {
+      "tp": 883,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.994,
+      "recall": 1.0,
+      "f1": 0.997,
+      "n_truth": 883
+    },
+    "speeding": {
+      "tp": 433,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "n_truth": 433
+    }
+  },
+  "scoring": {
+    "spearman_score_vs_latent_risk": -0.705,
+    "holdout": {
+      "n_drivers": 33,
+      "n_small_trips": 3,
+      "mae_raw": 0.56,
+      "mae_eb": 0.307
+    },
+    "alpha": 6.78,
+    "phi": 1.103,
+    "rate_per_km": {
+      "urban": 0.1207,
+      "arterial": 0.0808,
+      "highway": 0.0612,
+      "unknown": 0.0832
+    },
+    "score_min": 51.5,
+    "score_max": 99.1
+  },
+  "anomaly": {
+    "n_trips": 2344,
+    "n_anomalous": 72,
+    "roc_auc": 0.879,
+    "avg_precision": 0.339,
+    "precision_at_k": 0.375,
+    "n_flagged": 71,
+    "flag_precision": 0.38,
+    "flag_recall": 0.375,
+    "baseline_harsh_rate_roc_auc": 0.797
+  },
+  "coaching_reports": 40,
+  "report_week": "2026-12-14",
+  "chart_trip": "DRV-014-W4D4T1",
+  "runtime_s": 72.3
+}

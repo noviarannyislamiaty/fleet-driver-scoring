@@ -1,0 +1,19 @@
+{
+  "rate_per_km": {
+    "urban": 0.12069865405369733,
+    "arterial": 0.08078036011082264,
+    "highway": 0.061234851699984834,
+    "unknown": 0.08323318614182376
+  },
+  "alpha": 6.7795555006519255,
+  "phi": 1.1025446072720582,
+  "base_score": 75.0,
+  "points_per_doubling": 25.0,
+  "weights": {
+    "harsh_brake": 1.0,
+    "harsh_accel": 0.6,
+    "harsh_corner": 1.0,
+    "speeding": 1.0,
+    "erratic": 2.0
+  }
+}
